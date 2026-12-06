@@ -71,6 +71,7 @@ Example 3
 Input:
 
 asteroids = [10,2,-5]
+
 Output:
 ```
 [10]
@@ -98,7 +99,7 @@ On the other side, the asteroid 2 destroys -1.
 
 Since 2 and 4 are both moving right, they never collide.
 
-Constraints
+Constraints.
 
 ```
 2 <= asteroids.length <= 10^4
