@@ -20,7 +20,7 @@ Return the maximum profit you can achieve from this single transaction. If no pr
 prices = [7,1,5,3,6,4]
 ```
 
-**Output**
+**Output**.
 
 ```text
 5
