@@ -69,10 +69,10 @@ The goal is to design an algorithm that efficiently narrows down the search spac
 ---
 
 ## Complexity Requirements
-
+``````
 - **Time Complexity:** `O(log n)`
 - **Space Complexity:** `O(1)`
-
+``````
 ---
 
 ## Tags
